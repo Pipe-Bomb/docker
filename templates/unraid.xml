@@ -22,16 +22,8 @@
   <ExtraParams/>
   <PostArgs/>
   <DateInstalled/>
-  <ExternalLinks>
-    <Link>
-      <Title>GitHub</Title>
-      <URL>https://github.com/pipe-bomb</URL>
-    </Link>
-    <Link>
-      <Title>Website</Title>
-      <URL>https://pipebomb.net</URL>
-    </Link>
-  </ExternalLinks>
+  <Project>https://github.com/pipe-bomb/docker</Project>
+  <Support>https://discord.gg/amcBwNdHRF</Support>
   <Config Name="Web Port" Target="9193" Default="9193" Mode="tcp" Description="Port Pipe Bomb will be accessible on." Type="Port" Display="always" Required="true" Mask="false">9193</Config>
   <Config Name="Data Path" Target="/data" Default="/mnt/user/appdata/pipe-bomb/data" Mode="rw" Description="Where Pipe Bomb stores its database and core data." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/pipe-bomb/data</Config>
   <Config Name="Resources Path" Target="/srv/api/resources" Default="/mnt/user/appdata/pipe-bomb/resources" Mode="rw" Description="Where Pipe Bomb stores resources such as album art and thumbnails." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/pipe-bomb/resources</Config>
